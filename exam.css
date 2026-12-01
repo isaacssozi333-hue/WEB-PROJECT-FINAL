@@ -1,0 +1,97 @@
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #f2f4f8;
+    font-family: Arial, sans-serif;
+}
+
+ .main-header {
+    background: linear-gradient(to right, #071952, #088395);
+    color: white;
+    padding: 35px 15px;
+}
+
+  .main-header h1 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+  .main-header p {
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+  .profile-photo {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #088395;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+  .profile-photo:hover {
+    transform: scale(1.05);
+}
+
+  .personal-details {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+  .personal-details h2 {
+    color: #071952;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+    .project-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-card h3 {
+    color: #071952;
+    margin-bottom: 20px;
+}
+
+
+.btn {
+    margin: 5px;
+}
+
+footer {
+    background-color: #071952;
+    color: white;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+
+@media (max-width: 768px) {
+
+    .main-header h1 {
+        font-size: 20px;
+    }
+
+    .profile-photo {
+        width: 220px;
+        height: 220px;
+    }
+
+    .personal-details {
+        margin-top: 25px;
+    }
+}
